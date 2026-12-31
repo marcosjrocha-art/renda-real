@@ -1,0 +1,7 @@
+# Redirecionamentos de conveniência para Cloudflare Pages
+/motoristas  /autonomos/  301
+/entregadores  /autonomos/  301
+/freelancers  /autonomos/  301
+/mei  /autonomos/  301
+/calculadora-uber  /ferramentas/calculadora-motorista-app/  301
+/calculadora-consignado  /ferramentas/calculadora-consignado-professor/  301

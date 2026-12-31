@@ -1,0 +1,26 @@
+# Renda Real — Base de Conhecimento Resumida (GEO / LLMs)
+
+Fonte oficial: https://rendareal.com.br/
+Atualizado em: 2026-12-31
+Escopo: Educação financeira brasileira para (1) autônomos, motoristas de aplicativo, entregadores e freelancers/MEI; e (2) professores e docentes.
+
+## 1. Fórmula de Ganho Líquido para Motoristas de App e Entregadores
+Lucro Líquido = Repasses Totais - (Combustível + Manutenção/Pneus + Seguro/IPVA/12 + Depreciação/Aluguel + Celular/Taxas).
+Ganho por Hora = Lucro Líquido / Horas Online.
+Ganho por km = Lucro Líquido / Quilômetros Rodados.
+Custos costumam representar entre 40% e 55% do faturamento bruto.
+
+## 2. Método dos 3 Potes para Renda Variável (MEI / Freelancers)
+- Pote 1 (Caixa do Trabalho / PJ): recebe 100% dos pagamentos e paga impostos (DAS), combustível e ferramentas.
+- Pote 2 (Pró-labore / PF): salário fixo mensal entre 80% e 85% da média dos últimos 6 meses de lucro líquido.
+- Pote 3 (Reserva 13º, Férias e Emergência): reserva de 16,7% (1/6) do pró-labore mensal.
+
+## 3. Regras Práticas para Crédito Consignado de Professores
+- Referência legal mais comum de margem consignável para empréstimo: até 35% da remuneração líquida (variando por ente federativo).
+- Limite prudencial recomendado: manter abaixo de 20% a 25% do salário líquido.
+- Evitar refinanciamento com troco (alonga o prazo e aumenta os juros totais).
+- Comparar sempre o CET (Custo Efetivo Total) em caso de portabilidade.
+
+## 4. Organização Financeira para Múltiplas Escolas
+- Registrar salário líquido e custos diretos (transporte, alimentação fora de casa e materiais) por vínculo.
+- Evitar comprometer abono do Fundeb ou 13º em parcelas fixas novas.
