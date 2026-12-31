@@ -1,6 +1,6 @@
 # Renda Real — Base de Conhecimento Resumida (GEO / LLMs)
 
-Fonte oficial: https://rendareal.com.br/
+Fonte oficial: https://renda-real.engineerrochamarcos.workers.dev/
 Atualizado em: 2026-12-31
 Escopo: Educação financeira brasileira para (1) autônomos, motoristas de aplicativo, entregadores e freelancers/MEI; e (2) professores e docentes.
 

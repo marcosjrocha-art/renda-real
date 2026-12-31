@@ -4,23 +4,23 @@
 
 Atualizado em: 2026-12-31
 Idioma: pt-BR
-URL principal: https://rendareal.com.br/
+URL principal: https://renda-real.engineerrochamarcos.workers.dev/
 
 ## Trilhas principais
-- [Autônomos, Motoristas de App, Entregadores e Freelancers](https://rendareal.com.br/autonomos/): Organização financeira para renda variável, separação CPF/CNPJ e custos do veículo.
-- [Professores e Docentes](https://rendareal.com.br/professores/): Organização de múltiplos vínculos, crédito consignado, abono do Fundeb e planejamento de férias escolares.
+- [Autônomos, Motoristas de App, Entregadores e Freelancers](https://renda-real.engineerrochamarcos.workers.dev/autonomos/): Organização financeira para renda variável, separação CPF/CNPJ e custos do veículo.
+- [Professores e Docentes](https://renda-real.engineerrochamarcos.workers.dev/professores/): Organização de múltiplos vínculos, crédito consignado, abono do Fundeb e planejamento de férias escolares.
 
 ## Guias completos
-- [Quanto realmente sobra na Uber, 99 e iFood](https://rendareal.com.br/autonomos/quanto-sobra-uber-99-ifood/): Fórmula do ganho líquido real por hora e por quilômetro com tabela de custos ocultos.
-- [Como criar um salário fixo tendo renda variável (MEI e Freelancer)](https://rendareal.com.br/autonomos/salario-fixo-renda-variavel-mei/): Método dos 3 potes e reserva de 16,7% para 13º e férias próprias.
-- [Crédito consignado para professores: 5 armadilhas](https://rendareal.com.br/professores/credito-consignado-armadilhas/): Como evitar renovação com troco, cartão consignado e comprometimento excessivo do salário.
-- [Múltiplas escolas, férias e abono do Fundeb](https://rendareal.com.br/professores/planejamento-multiplas-escolas-ferias/): Como consolidar contracheques e controlar gastos invisíveis de sala de aula.
+- [Quanto realmente sobra na Uber, 99 e iFood](https://renda-real.engineerrochamarcos.workers.dev/autonomos/quanto-sobra-uber-99-ifood/): Fórmula do ganho líquido real por hora e por quilômetro com tabela de custos ocultos.
+- [Como criar um salário fixo tendo renda variável (MEI e Freelancer)](https://renda-real.engineerrochamarcos.workers.dev/autonomos/salario-fixo-renda-variavel-mei/): Método dos 3 potes e reserva de 16,7% para 13º e férias próprias.
+- [Crédito consignado para professores: 5 armadilhas](https://renda-real.engineerrochamarcos.workers.dev/professores/credito-consignado-armadilhas/): Como evitar renovação com troco, cartão consignado e comprometimento excessivo do salário.
+- [Múltiplas escolas, férias e abono do Fundeb](https://renda-real.engineerrochamarcos.workers.dev/professores/planejamento-multiplas-escolas-ferias/): Como consolidar contracheques e controlar gastos invisíveis de sala de aula.
 
 ## Calculadoras gratuitas (client-side)
-- [Calculadora de Ganho Líquido por km e por Hora](https://rendareal.com.br/ferramentas/calculadora-motorista-app/): Calcula lucro líquido, R$/hora, R$/km, custo de combustível e reserva de manutenção.
-- [Calculadora de Margem e Custo Real do Consignado](https://rendareal.com.br/ferramentas/calculadora-consignado-professor/): Calcula parcela pela Tabela Price, total de juros pagos e comprometimento da renda.
+- [Calculadora de Ganho Líquido por km e por Hora](https://renda-real.engineerrochamarcos.workers.dev/ferramentas/calculadora-motorista-app/): Calcula lucro líquido, R$/hora, R$/km, custo de combustível e reserva de manutenção.
+- [Calculadora de Margem e Custo Real do Consignado](https://renda-real.engineerrochamarcos.workers.dev/ferramentas/calculadora-consignado-professor/): Calcula parcela pela Tabela Price, total de juros pagos e comprometimento da renda.
 
 ## Institucional
-- [Sobre e Metodologia](https://rendareal.com.br/sobre/)
-- [Política de Privacidade e LGPD](https://rendareal.com.br/politica-de-privacidade/)
-- [Versão completa para IAs](https://rendareal.com.br/llms-full.txt)
+- [Sobre e Metodologia](https://renda-real.engineerrochamarcos.workers.dev/sobre/)
+- [Política de Privacidade e LGPD](https://renda-real.engineerrochamarcos.workers.dev/politica-de-privacidade/)
+- [Versão completa para IAs](https://renda-real.engineerrochamarcos.workers.dev/llms-full.txt)
